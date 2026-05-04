@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Rashmi Ranjan Dash 👋
 
-<!--
-**rashmi1898/rashmi1898** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend Developer with ~2 years of experience
 
-Here are some ideas to get you started:
+## 🚀 Skills
+- React.js, Next.js
+- JavaScript, HTML, CSS
+- Material UI, Bootstrap
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔐 Expertise
+- Authentication (Cookies, 2FA)
+- Role-Based Access Control
+- Workflow Systems
+
+## 💼 Projects (Company Level)
+- HRMS System
+- Requisition & Order Workflow System
+- Hospital Management System
+
+## 📫 Contact
+Email: rashmirrd75@gmail.com
